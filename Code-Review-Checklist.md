@@ -1,9 +1,9 @@
 # Code Review Checklist
-1. Run ReSharper Cleanup
-2. Run ReSharper Inpect->This; fix issues
-3. Fix any .NET warnings 
+1. Run **ReSharper** Cleanup
+2. Run **ReSharper** Inpect->this; fix issues
+3. Fix all .NET warnings 
 4. Verify code follows eRequester coding standards
-5. Follows eRequester Architecture:
+5. Follows **eRequester **Architecture:
     - Queries are in Implementation Layer
     - Custom logic is in Custom classes
     - Business Logic is in the Framework
