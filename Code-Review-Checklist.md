@@ -1,17 +1,4 @@
-# Code Quality
-
-## Code Metrics
-- Run every month(?)
-- Geoff to design/maintain reports
-
-## Code Reviews
-- Pair developers each developer discusses approach during ticket and code reviews when shelved
-  - Dan / Sam
-  - Binh / Tuni
-  - Virgil / Adrian
-- Final Code Review approval is done by Doug or Robert
-
-## Code Review Checklist
+# Code Review Checklist
 1. Run ReSharper Cleanup
 2. Run ReSharper Inpect->This; fix issues
 3. Fix any .NET warnings 
