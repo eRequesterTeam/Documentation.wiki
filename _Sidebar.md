@@ -1,0 +1,1 @@
+[Coding Standards](https://github.com/eRequesterTeam/Documentation/wiki/Coding-Standards)
