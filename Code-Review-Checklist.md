@@ -3,7 +3,7 @@
 2. Run **ReSharper** Inpect->this; fix issues
 3. Fix all .NET warnings 
 4. Verify code follows eRequester [Coding Standards](https://github.com/eRequesterTeam/Documentation/wiki/Coding-Standards)
-5. Follows **eRequester **Architecture:
+5. Follows **eRequester** Architecture:
     - Queries are in Implementation Layer
     - Custom logic is in Custom classes
     - Business Logic is in the Framework
