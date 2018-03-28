@@ -23,13 +23,12 @@
     - Do not use built-in DOM functions like 'getElementByID' instead use jQuery selectors
     - Do Not use Type Coercion when comparing variables in an expression, instead use 'Strict Equality Comparisons' and cast your variables.
 
-Inline Refactoring
-Developers will be expected to achieve a defined level of refactoring when checking in code. 
-  automated
+
+  Automated Refactoring
 	- apply ReSharper suggestions for coding standards 
 	- apply ReSharper cleanup where applicable
 	
-  manual
+  Manual Refactoring
   - Reducing "Big If" statements
   - Creating enums for hard-coded integers
   - Renaming variables to accurately describe what they hold
