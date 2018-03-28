@@ -25,12 +25,17 @@
 
 
   Automated Refactoring
-	- apply ReSharper suggestions for coding standards 
-	- apply ReSharper cleanup where applicable
+  - apply ReSharper suggestions for coding standards 
+  - apply ReSharper cleanup where applicable
 	
   Manual Refactoring
   - Reducing "Big If" statements
   - Creating enums for hard-coded integers
   - Renaming variables to accurately describe what they hold
-  - determine if initial code was the correct choice to solve the problem
-  - determine if the code could be updated with C# features that weren't available at time of original coding
+  - Determine if initial code was the correct choice to solve the problem
+  - Determine if the code could be updated with C# features that weren't available at time of original coding
+  - Loops should be replaced with LINQ where appropriate
+  - String manipulations should be evaluated to see if there's a Framework class to do the transformation
+  - Non OO code that is too large to be refactored into objects should be refactored in place by:
+     - Breaking data into local variables that describe accurately what it is/does
+     - Organize existing code into discreet work (ie don't do everything at once)
