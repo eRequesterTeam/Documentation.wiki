@@ -58,6 +58,8 @@ __X DO NOT__ capitalize each word in so-called closed-form compound words.
 
 ## Naming Conventions
 
+__X DO NOT__ use Company names as identifiers, this includes Pages, Reports, Queries, Tables, or anything that would be visible to a user.
+
 __✓ DO__ choose easily readable identifier names.
 
 > For example, a property named `HorizontalAlignment` is more English-readable than `AlignmentHorizontal`.
